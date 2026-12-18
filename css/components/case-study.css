@@ -1,0 +1,88 @@
+/* Mantém tokens, tipografia e componentes do portfólio. Escopo isolado. */
+.case-study { margin-top: 11rem; }
+.case-study .case-back { font-weight: 500; text-decoration: underline; }
+.case-study .case-main { margin-bottom: 9rem; }
+.case-study .case-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 4rem;
+  align-items: center;
+  margin-bottom: 7rem;
+}
+.case-study h1 { line-height: 1.12; margin: 1rem 0 1.6rem; }
+.case-study .case-eyebrow {
+  font-size: 1.35rem;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+  color: #28685e;
+  margin: 0;
+}
+.case-study .case-lead {
+  font-size: 2.3rem;
+  color: var(--secondary-color);
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 1.6rem;
+}
+.case-study p { line-height: 1.85; }
+.case-study .case-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.4rem; }
+.case-study .case-actions .btn { padding: 1.2rem 2.2rem; }
+.case-study .case-overview {
+  background: linear-gradient(135deg, #153b48, #23756d);
+  color: var(--white);
+  padding: 3.2rem;
+  border-radius: 1.6rem;
+}
+.case-study .case-overview .case-eyebrow { color: #d2f4e8; }
+.case-study .case-overview h2 { font-size: 3.2rem; line-height: 1.2; margin: 1rem 0 2.4rem; }
+.case-study .case-flow { list-style: decimal; padding-left: 2.1rem; }
+.case-study .case-flow li { line-height: 1.5; padding: .9rem 0 .9rem .6rem; border-bottom: 1px solid #ffffff40; }
+.case-study .case-overview-note { font-size: 1.35rem; margin: 1.8rem 0 0; color: #e1f5ef; }
+.case-study .case-section { margin: 0 0 5.5rem; scroll-margin-top: 10rem; }
+.case-study .case-section > h2 { font-size: clamp(2.6rem, 3.5vw, 3.6rem); line-height: 1.25; margin: 0 0 1.6rem; }
+.case-study .case-section > p + h2 { margin-top: 3.2rem; }
+.case-study .case-grid, .case-study .case-validation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+.case-study .case-feature, .case-study .case-validation > div {
+  background: var(--light-tertiary-color);
+  border-radius: 1.2rem;
+  padding: 2.4rem;
+}
+.case-study .case-feature h3, .case-study .case-validation h3 {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  margin: 0 0 .8rem;
+  line-height: 1.4;
+}
+.case-study .case-tech { border-top: 1px solid var(--gray); }
+.case-study .case-tech > div {
+  display: grid;
+  grid-template-columns: minmax(0, 23rem) minmax(0, 1fr);
+  gap: 2rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--gray);
+  line-height: 1.65;
+}
+.case-study .case-tech dt { font-weight: 700; color: var(--secondary-color); }
+.case-study .case-contributions { list-style: disc; padding-left: 2.2rem; margin-bottom: 2rem; }
+.case-study .case-contributions li { padding-left: .4rem; margin-bottom: 1.1rem; line-height: 1.8; }
+.case-study .case-link, .case-study .case-sources a { text-decoration: underline; font-weight: 500; }
+.case-study .case-sources { margin-top: 1.6rem; }
+.case-study .footer__copyright { margin-top: 2rem; }
+.case-study a:focus-visible { outline: 2px solid #28685e; outline-offset: 4px; }
+@media only screen and (max-width: 768px) {
+  .case-study .case-hero, .case-study .case-grid, .case-study .case-validation { grid-template-columns: minmax(0, 1fr); }
+  .case-study .case-hero { gap: 2.4rem; margin-bottom: 5rem; }
+  .case-study .case-overview { padding: 2.5rem; }
+  .case-study .navbar .navbar__content { gap: 1rem; padding: 2rem; }
+  .case-study .case-section { margin-bottom: 4rem; }
+  .case-study .case-tech > div { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
+}
+@media only screen and (max-width: 425px) {
+  .case-study .navbar .navbar__content .navbar__brand { font-size: 1.9rem; }
+  .case-study .case-actions .btn { width: 100%; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .case-study * { scroll-behavior: auto; }
+}

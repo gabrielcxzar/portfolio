@@ -96,3 +96,24 @@
 @media only screen and (max-width: 768px) {
   .projects ul li .project-visual { flex: none; min-height: 22rem; padding: 2.5rem; }
 }
+
+/* Case de hackathon: mantém o padrão visual dos demais estudos de caso. */
+.projects ul li .project-visual--salvador {
+  background: linear-gradient(135deg, #153b48, #23756d);
+}
+
+.projects #salvador-conecta {
+  scroll-margin-top: 10rem;
+}
+
+.projects #salvador-conecta .projects__info {
+  flex: 1 1 47rem;
+  min-width: 0;
+}
+
+@media only screen and (max-width: 768px) {
+  .projects #salvador-conecta .projects__info {
+    flex: none;
+    width: 100%;
+  }
+}

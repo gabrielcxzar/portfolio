@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Estudo de caso Salvador Conecta: inteligência territorial para zeladoria urbana, desenvolvido em equipe no Salvador Smart City Hack, com contribuições de Gabriel Cézar." />
+    <title>Salvador Conecta | Gabriel Cézar</title>
+    <link rel="stylesheet" href="../css/extends.css" />
+    <link rel="stylesheet" href="../css/components/case-study.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+  </head>
+  <body class="case-study">
+    <nav class="navbar" aria-label="Navegação do estudo de caso">
+      <div class="navbar__content max-width mb-0">
+        <a class="navbar__brand" href="../index.html">Gabriel Cezar</a>
+        <a class="case-back" href="../index.html#salvador-conecta">&larr; Projetos</a>
+      </div>
+    </nav>
+
+    <main class="case-main max-width">
+      <section class="case-hero" aria-labelledby="case-title">
+        <div>
+          <p class="case-eyebrow">Salvador Smart City Hack · Dezembro de 2026</p>
+          <h1 id="case-title">Salvador Conecta</h1>
+          <p class="case-lead">Cada trajeto transforma a cidade.</p>
+          <p>
+            MVP de inteligência territorial para apoiar a identificação de possíveis problemas
+            urbanos, a organização de evidências e a priorização de intervenções com contexto
+            social e territorial. Desenvolvido em equipe durante o hackathon.
+          </p>
+          <div class="case-actions">
+            <a class="btn btn-primary" href="https://github.com/gabrielcxzar/salvador-conecta" target="_blank" rel="noopener noreferrer">Ver código-fonte &rarr;</a>
+            <a class="btn btn-secondary" href="#contribuicao">Minha contribuição</a>
+          </div>
+        </div>
+        <aside class="case-overview" aria-label="Resumo do projeto">
+          <p class="case-eyebrow">Inteligência territorial</p>
+          <h2>Da observação à intervenção</h2>
+          <ol class="case-flow">
+            <li>Capturar imagens e localização aproximada</li>
+            <li>Analisar evidências e sugerir ocorrências</li>
+            <li>Revisar e priorizar com contexto territorial</li>
+            <li>Acompanhar intervenção e verificação</li>
+          </ol>
+          <p class="case-overview-note">Fluxo conceitual do MVP · decisão humana</p>
+        </aside>
+      </section>
+
+      <section class="case-section" aria-labelledby="problema">
+        <h2 class="secondary-title" id="problema">O desafio</h2>
+        <p>
+          Como aproveitar deslocamentos que já acontecem em Salvador para identificar possíveis
+          buracos e descarte irregular de resíduos, sem depender de novas viagens exclusivamente
+          para fiscalização? Registrar um problema é só parte do desafio: também é preciso
+          organizar evidências, distinguir registros repetidos e avaliar onde uma intervenção
+          pode ter maior relevância social.
+        </p>
+        <h2 class="secondary-title">A solução proposta</h2>
+        <p>
+          O Salvador Conecta propõe aproveitar câmeras em veículos autorizados e, no MVP,
+          a câmera de um smartphone. As imagens passam por uma análise visual preliminar,
+          com localização aproximada e revisão humana. O painel consolida observações
+          em ocorrências e reúne dados territoriais para apoiar a decisão, com foco em
+          severidade, persistência, serviços essenciais, acessibilidade e vulnerabilidade.
+          A pontuação é experimental e pode ser parcial quando faltam dados.
+        </p>
+      </section>
+
+      <section class="case-section" aria-labelledby="funcionalidades">
+        <h2 class="secondary-title" id="funcionalidades">Funcionalidades do MVP</h2>
+        <div class="case-grid">
+          <article class="case-feature">
+            <h3>Coleta por smartphone</h3>
+            <p>Câmera, GPS, sessões de captura e pareamento temporário via HTTPS; galeria local e triagem experimental de nitidez e iluminação.</p>
+          </article>
+          <article class="case-feature">
+            <h3>Análise visual multimodal</h3>
+            <p>Integração com Grok para sugerir buracos e descarte irregular após revisão e autorização. Distingue imagem insuficiente de ausência de detecção.</p>
+          </article>
+          <article class="case-feature">
+            <h3>Mapa e contexto territorial</h3>
+            <p>Painel com Leaflet e OpenStreetMap, ocorrências, filtros, evidências e dados agregados do IBGE importados por scripts.</p>
+          </article>
+          <article class="case-feature">
+            <h3>Prioridade e gestão de ocorrências</h3>
+            <p>Sugestões revisáveis de duplicidade, fatores de prioridade, histórico, registro de intervenção e verificação humana.</p>
+          </article>
+          <article class="case-feature">
+            <h3>Processamento de vídeo</h3>
+            <p>Amostragem de MP4 e reprodução sincronizada com eventos e rota declarada. Módulo mantido no código, fora do menu principal atual; não é inferência em tempo real.</p>
+          </article>
+          <article class="case-feature">
+            <h3>Privacidade por revisão</h3>
+            <p>Receptor mobile separado da administração local; confirmação antes do envio de imagens ao provedor externo. Não há anonimização automática validada.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="tecnologias">
+        <h2 class="secondary-title" id="tecnologias">Arquitetura e tecnologias</h2>
+        <dl class="case-tech">
+          <div><dt>Frontend</dt><dd>React, TypeScript, Vite, Tailwind CSS</dd></div>
+          <div><dt>Backend e dados</dt><dd>Python, FastAPI, Pydantic, SQLAlchemy, SQLite, Alembic</dd></div>
+          <div><dt>Visão computacional</dt><dd>OpenCV, Pillow, FFmpeg, Grok 4.7 (xAI)</dd></div>
+          <div><dt>Geoinformação</dt><dd>Leaflet, OpenStreetMap, Nominatim, dados agregados do IBGE</dd></div>
+          <div><dt>Coleta e testes</dt><dd>Cloudflare Quick Tunnel, Pytest, Playwright, PowerShell</dd></div>
+        </dl>
+      </section>
+
+      <section class="case-section" id="contribuicao" aria-labelledby="contribuicao-title">
+        <h2 class="secondary-title" id="contribuicao-title">Minha contribuição</h2>
+        <p>Atuei no desenvolvimento em equipe, com entregas full stack registradas no histórico do GitHub:</p>
+        <ul class="case-contributions">
+          <li><strong>Coletor mobile:</strong> implementação do receptor isolado por smartphone, sessões, captura e integração com a API.</li>
+          <li><strong>Revisão de evidências:</strong> central local de privacidade, galeria de sessões e vínculo entre resultados revisados e ocorrências.</li>
+          <li><strong>Qualidade e experiência de uso:</strong> triagem local experimental com OpenCV, distinção entre negativos e testes de bancada e aprimoramento do fluxo de revisão e navegação.</li>
+          <li><strong>Preparação da demonstração:</strong> scripts de instalação, inicialização e transferência privada dos dados para outro computador, com testes e documentação.</li>
+        </ul>
+        <a class="case-link" href="https://github.com/gabrielcxzar/salvador-conecta/commits/main/" target="_blank" rel="noopener noreferrer">Consultar histórico de colaboração &rarr;</a>
+      </section>
+
+      <section class="case-section" aria-labelledby="validacao">
+        <h2 class="secondary-title" id="validacao">Validação e limitações</h2>
+        <div class="case-validation">
+          <div>
+            <h3>O que foi demonstrado</h3>
+            <p>
+              A documentação registra 20 capturas em duas sessões de smartphone com GPS, além de
+              análises de imagens e testes de bancada. A equipe também registrou 30 testes backend
+              aprovados, build do frontend e três testes de navegador na missão 08.
+              Os testes automatizados não medem a precisão do modelo de IA.
+            </p>
+          </div>
+          <div>
+            <h3>O que ainda precisa ser validado</h3>
+            <p>
+              Detecção positiva em vias públicas com material autorizado, cobertura territorial,
+              precisão estatística, calibração da prioridade, anonimização e segurança de produção.
+              O MVP não possui integração oficial com veículos ou órgãos públicos e não comprova
+              redução de custos ou impacto na cidade.
+            </p>
+          </div>
+        </div>
+        <p class="case-sources">
+          Documentação técnica:
+          <a href="https://github.com/gabrielcxzar/salvador-conecta/blob/d8c55ed4eb56be4e3174691b6054063760278e22/docs/evaluation.md" target="_blank" rel="noopener noreferrer">avaliação</a> ·
+          <a href="https://github.com/gabrielcxzar/salvador-conecta/blob/d8c55ed4eb56be4e3174691b6054063760278e22/docs/testing.md" target="_blank" rel="noopener noreferrer">testes</a> ·
+          <a href="https://github.com/gabrielcxzar/salvador-conecta/blob/d8c55ed4eb56be4e3174691b6054063760278e22/docs/architecture.md" target="_blank" rel="noopener noreferrer">arquitetura</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer__content max-width mb-0">
+        <a class="btn btn-secondary" href="../index.html#salvador-conecta">&larr; Voltar aos projetos</a>
+        <p class="footer__copyright">© 2026 Gabriel Cézar. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
